@@ -1,0 +1,21 @@
+# Spring Boot Application Configuration Template
+# Copy this file to application.properties and fill in your Azure credentials
+
+spring.application.name=AzureFileStorage
+spring.servlet.multipart.max-file-size=10MB
+spring.servlet.multipart.max-request-size=10MB
+
+# Azure Blob Storage Configuration
+# Get your connection string from Azure Portal:
+# 1. Go to your Storage Account
+# 2. Navigate to "Access keys"
+# 3. Copy "Connection string" from key1 or key2
+
+azure.storage.connection.string=YOUR_AZURE_STORAGE_CONNECTION_STRING_HERE
+azure.storage.container.name=YOUR_CONTAINER_NAME_HERE
+
+# Example connection string format:
+# DefaultEndpointsProtocol=https;AccountName=youraccount;AccountKey=yourkey==;EndpointSuffix=core.windows.net
+
+# Example container name:
+# uploads or files
