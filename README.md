@@ -32,9 +32,9 @@ A Spring Boot web application for file storage management using **Microsoft Azur
 - **Azure Storage Account** (Data Management)
 
 ### Tools
-- **VS Code** / **Spring Tool Suite** (IDE)
+- **Spring Tool Suite** (IDE)
 - **Git** (Version Control)
-- **Azure CLI** / **Azure Portal** (Deployment)
+- **Azure Portal** (Deployment)
 
 ## 📁 Project Structure
 
